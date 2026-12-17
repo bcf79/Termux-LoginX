@@ -36,7 +36,7 @@ $ bash delete.sh
 ## Observation
 This is a tool for education only, I am not responsible for any misuse
 ### Original Author
-<a href="https://github.com/Whomrx666"><img src="https://img.shields.io/badge/Original-Author-brightgreen.svg" alt=""/></a>
+<a href="http://github.com/bcf79"><img src="https://img.shields.io/badge/Original-Author-brightgreen.svg" alt=""/></a>
 
 ### <<< If you copy , Then Give me The Credits >>>
 
